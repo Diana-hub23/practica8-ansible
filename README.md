@@ -106,25 +106,4 @@ Crear archivo /home/itla/app/hola.txt
 
 Instalar “cowsay”
 
-Ejecutar un comando de prueba
 
-🚀 Cómo usar este proyecto
-1️⃣ Clonar el repositorio
-git clone https://github.com/Diana-hub23/practica8-ansible.git
-cd practica8-ansible
-
-2️⃣ Construir la imagen Docker
-docker build -t ansible-server .
-
-3️⃣ Levantar los 5 servidores
-docker-compose up -d
-
-4️⃣ Probar conexión con Ansible
-ansible servers -m ping
-
-
-Salida esperada:
-✔️ “pong” en los 5 servidores
-
-5️⃣ Ejecutar el playbook
-ansible-playbook playbook.yml
